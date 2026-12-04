@@ -1,0 +1,6 @@
+/* v11 fixes */
+/* 1. Expertise heading always centred, balanced line breaks */
+html body .xhead h1,html body .xhead h1.xsub{margin-left:auto!important;margin-right:auto!important;text-align:center!important;max-width:980px!important;text-wrap:balance}
+/* 2. Entry motion: calm fade only, no upward movement, no staggered layers */
+html body.js .rv,.js .rv{transform:none!important;transition:opacity .6s ease!important}
+.ind-grid.in .ind-box{animation:none!important}
